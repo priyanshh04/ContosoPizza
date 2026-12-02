@@ -1,0 +1,36 @@
+
+@ContosoPizza_HostAddress = http://localhost:5097
+
+### Get all pizzas
+GET {{ContosoPizza_HostAddress}}/pizza
+Accept: application/json
+
+### Get pizza by ID
+GET {{ContosoPizza_HostAddress}}/pizza/1
+Accept: application/json
+
+### Create a new pizza
+POST {{ContosoPizza_HostAddress}}/pizza
+Content-Type: application/json
+
+{
+    "name": "Farmhouse Pizza",
+    "isGlutenFree": false
+}
+
+### Update pizza
+PUT {{ContosoPizza_HostAddress}}/pizza/3
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Cheese Burst Pizza",
+    "isGlutenFree": true
+}
+
+### Delete pizza
+DELETE {{ContosoPizza_HostAddress}}/pizza/3
+
+### Display final records
+GET {{ContosoPizza_HostAddress}}/pizza
+Accept: application/json

@@ -1,0 +1,128 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contoso Pizza Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍕 Contoso Pizza</h1>
+        <p>Pizza Management System</p>
+    </header>
+
+    <main class="container">
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Pizzas</p>
+                <h2 id="totalPizzas">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Gluten Free</p>
+                <h2 id="glutenFreeCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Regular Pizzas</p>
+                <h2 id="regularCount">0</h2>
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <h2>Manage Pizza</h2>
+
+            <form id="pizzaForm">
+
+                <input type="hidden" id="pizzaId">
+
+                <div class="form-row">
+
+                    <input type="text"
+                           id="pizzaName"
+                           placeholder="Enter pizza name"
+                           maxlength="100"
+                           required>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox"
+                               id="isGlutenFree">
+                        Gluten Free
+                    </label>
+
+                    <button type="submit"
+                            id="saveButton"
+                            class="primary">
+                        + Add Pizza
+                    </button>
+
+                    <button type="button"
+                            id="resetButton"
+                            class="secondary">
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+            <p id="message" role="status"></p>
+
+        </section>
+
+        <section class="panel">
+
+            <div class="table-header">
+
+                <h2>Pizza Inventory</h2>
+
+                <input type="search"
+                       id="searchInput"
+                       placeholder="Search pizzas...">
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Pizza Name</th>
+                            <th>Gluten Free</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="pizzaTable"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Contoso Pizza Management System
+        <br>
+        ASP.NET Core | EF Core | SQL Server
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
