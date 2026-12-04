@@ -23,6 +23,7 @@ namespace ContosoPizza.Controllers
             return await _service.GetAll();
         }
 
+        // GET: /pizza/1
         [HttpGet("{id}")]
         public async Task<ActionResult<Pizza>> Get(int id)
         {
